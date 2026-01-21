@@ -1,0 +1,16 @@
+<Solution>
+  <Project Path="Arrays/Arrays.csproj" Id="066bb479-5acd-4ed5-99e2-df069f7c4a1d" />
+  <Project Path="ClassesAndObjects/ClassesAndObjects.csproj" Id="dce2af78-cc5a-4524-af67-0064a7c63d5f" />
+  <Project Path="ConditionalStatements/ConditionalStatements.csproj" Id="72201e75-a1fa-469d-8ff1-34a8e752801d" />
+  <Project Path="DataTimeManipulations/DataTimeManipulations.csproj" Id="369d03ec-e968-4400-afbc-831429724b74" />
+  <Project Path="ExceptionHandling/ExceptionHandling.csproj" Id="7de7391e-4529-47e2-b16e-c22ddeb4bd14" />
+  <Project Path="HelloWorld/HelloWorld.csproj" />
+  <Project Path="Inheritance/Inheritance.csproj" Id="4ce54056-e976-406e-8e8d-b7517347ca8d" />
+  <Project Path="InputOutput/InputOutput.csproj" />
+  <Project Path="ListCollections/ListCollections.csproj" Id="5a041daf-063a-486a-b520-32cf4e206618" />
+  <Project Path="MathOperators/MathOperators.csproj" Id="84219e84-328d-40fb-8392-6cca2e4279ac" />
+  <Project Path="Methods/Methods.csproj" Id="c82e3004-a324-48e7-a2a9-55f2c2ee0d3b" />
+  <Project Path="RepetitionStatements/RepetitionStatements.csproj" Id="a276471a-92db-4c9b-b3f7-d753daf6b0d7" />
+  <Project Path="StringManipulation/StringManipulation.csproj" Id="1a10394a-e431-46fe-891d-376c6f72149a" />
+  <Project Path="VariablesAndDatatypes/VariablesAndDatatypes.csproj" Id="d741541b-2b65-49d9-9514-1ad17d83295a" />
+</Solution>
